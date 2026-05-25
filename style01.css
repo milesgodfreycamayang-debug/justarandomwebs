@@ -1,0 +1,829 @@
+body{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.int{
+    color: rgb(255, 254, 254);
+    text-shadow: 0 0 5px white, 0 0 10px rgb(255, 134, 134), 0 0 20px rgb(255, 62, 62), 0 0 40px red;
+    position: absolute;
+}
+.intl{
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 5px white, 0 0 10px rgb(255, 120, 120), 0 0 20px rgb(255, 73, 73), 0 0 40px red;
+    position: absolute;
+}
+.int:hover{
+    animation: hover ease both;
+    animation-duration: 0.2s;
+}
+.intl:hover{
+    animation: hover ease both;
+    animation-duration: 0.2s;
+}
+.btn{
+    color: white;
+    background-color: red;
+    padding: 10px;
+    border-radius: 6px;
+    border: 10px outset red;
+    cursor: pointer;
+    text-shadow: 0 0 5px white, 0 0 10px rgb(255, 120, 120), 0 0 20px rgb(255, 73, 73), 0 0 40px red;
+    box-shadow: 0 0 5px white, 0 0 10px rgb(255, 120, 120), 0 0 20px rgb(255, 73, 73), 0 0 40px red;
+    position: absolute;
+}
+.btn:hover{
+    color: white;
+    background-color: rgb(189, 0, 0);
+    padding: 10px;
+    border-radius: 6px;
+    border: 10px outset rgb(189, 0, 0);
+    cursor: pointer;
+    animation: hover ease both;
+    animation-duration: 0.2s;
+}
+.btn:active{
+    color: white;
+    background-color: rgb(226, 0, 0);
+    padding: 10px;
+    border-radius: 6px;
+    border: 10px outset rgb(226, 0, 0);
+    cursor: pointer;
+    animation: active ease both;
+    animation-duration: 0.5s;
+}
+@keyframes hover{
+    from{}
+    to{transform: translatey(-10px)}
+}
+@keyframes active{
+    from{transform: translatey(-7px)}
+    to{transform: translatey(-3px)}
+}
+.petal1{
+    background-color: purple;
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 75vh;
+    left: 26vw;
+    cursor: pointer;
+    border: purple solid;
+}
+.petal1:hover{
+    background-color: rgb(80, 0, 80);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 75vh;
+    left: 26vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: hover ease both;
+    animation-duration: 0.2s;
+}
+.petal1:active{
+    background-color: rgb(110, 0, 110);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 75vh;
+    left: 26vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: hover ease both;
+    animation-duration: 0.2s;
+    animation: active ease both;
+    animation-duration: 0.5s;
+}
+.petal2{
+    background-color: purple;
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 74vh;
+    left: 12vw;
+    cursor: pointer;
+    border: purple solid;
+}
+.petal2:active{
+    background-color: rgb(110, 0, 110);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 74vh;
+    left: 12vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: active ease both;
+    animation-duration: 0.5s;
+}
+.petal2:hover{
+    background-color: rgb(80, 0, 80);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 74vh;
+    left: 12vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: hover ease both;
+    animation-duration: 0.2s;
+}
+.petal2:active{
+    background-color: rgb(80, 0, 80);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 74vh;
+    left: 12vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: active ease both;
+    animation-duration: 0.5s;
+}
+.petal3{
+    background-color: purple;
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 70vh;
+    left: 18.5vw;
+    cursor: pointer;
+    border: purple solid;
+}
+.petal3:hover{
+    background-color: rgb(80, 0, 80);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 70vh;
+    left: 18.5vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: hover ease both;
+    animation-duration: 0.2s;
+}
+.petal3:active{
+    background-color: rgb(110, 0, 110);
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 50px;
+    height: 50px;
+    border-radius: 360px;
+    position: absolute;
+    top: 70vh;
+    left: 18.5vw;
+    cursor: pointer;
+    border: purple solid;
+    animation: active ease both;
+    animation-duration: 0.5s;
+}
+.flower-screen-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; 
+}
+
+.pt1f {
+    background-color: purple;
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px purple, 0 0 40px purple;
+    width: 10px;
+    height: 10px;
+    border-radius: 360px;
+    position: absolute; 
+}
+
+#pt1 { top: 71vh; left: 16vw; }
+#pt2 { top: 72vh; left: 25vw; }
+#pt3 { top: 88vh; left: 14vw; }
+#pt4 { top: 92vh; left: 12vw; }
+#pt5 { top: 92vh; left: 25vw; }
+#pt6 { top: 89vh; left: 28vw; }
+
+.stem, .stem1, .stem2 {
+    background-color: green;
+    width: 8px;
+    height: 150px;
+    border-radius: 0 50% 50% 0;
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.stem {
+    top: 80vh;
+    left: 20vw;
+    transform: rotate(3deg);
+}
+
+.stem1 {
+    top: 80vh;
+    left: 22vw;
+    transform: rotate(21deg);
+}
+
+.stem2 {
+    top: 80vh;
+    left: 18vw;
+    transform: rotate(165deg);
+}
+#button{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 45vh;
+    left: 42.5vw;
+    text-align: center;
+    font-size: 30px;
+}
+#inth{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 10vh;
+    left: 20vw;
+    text-align: center;
+    font-size: 60px;
+}
+#button1, #button3, #button4, #button5, #button6, #button8{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 2.5vh;
+    left: 2.5vw;
+}
+#btnn{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 26vh;
+    left: 13vw;
+}
+#button2, #button7{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 2.5vh;
+    right: 2.5vw;
+}
+#intp{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 8vh;
+    right: 42.5vw;
+}
+#intho{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 8vh;
+    right: 42.5vw;
+}
+#intb{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 8vh;
+    right: 40vw;
+}
+#intm{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 30vh;
+    right: 30vw;
+}
+#intx{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 10vh;
+    left: 20vw;
+    text-align: center;
+    font-size: 60px;
+}
+#intc{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 10vh;
+    left: 20vw;
+    text-align: center;
+    font-size: 60px;
+}
+#intma{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 10vh;
+    left: 20vw;
+    text-align: center;
+    font-size: 60px;
+}
+#inty{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 30vh;
+    right: 30vw;
+}
+#intlh{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 8vh;
+    right: 27.5vw;
+    font-size: 75px;
+}
+#intlm{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 35vh;
+    right: 40vw;
+    font-size: 35px;
+}
+.flowerr-screen-wrapper{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; 
+}
+.petalr, .petalr1, .petalr2, .petalr3, .petalr4, .petalr5{
+    width: 40px;
+    height: 65px;
+    background-color: red;
+    border-radius: 60% 60% 10% 60% / 60%;
+    position: absolute;
+}
+.midr{
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: yellow;
+    position: absolute;
+}
+.stemr{
+    background-color: darkgreen;
+    width: 8px;
+    height: 150px;
+    border-radius: 0 50% 50% 0;
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.stemr{
+    top: 80vh;
+    left: 77vw;
+    transform: rotate(3deg);
+}
+.midr{
+    top: 73vh;
+    left: 75.5vw;
+    transform: rotate(3deg);
+}
+.petalr{
+    top: 65vh;
+    left: 74.5vw;
+    transform: rotate(-10deg);
+}
+.petalr1{
+    top: 65vh;
+    left: 77.7vw;
+    transform: rotate(29deg);
+}
+.petalr2{
+    top: 72vh;
+    left: 79vw;
+    transform: rotate(90deg);
+}
+.petalr3{
+    top: 71vh;
+    left: 73vw;
+    transform: rotate(-85deg);
+}
+.petalr4{
+    top: 78vh;
+    left: 78vw;
+    transform: rotate(150deg);
+}
+.petalr5{
+    top: 77vh;
+    left: 74vw;
+    transform: rotate(-100deg);
+}
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.cat-container {
+  position: relative;
+  width: 10%;
+  max-width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  animation: cat-travel 20s linear infinite;
+}
+
+.pixel-cat {
+  --p: 8px; 
+  width: var(--p);
+  height: var(--p);
+  position: absolute;
+  image-rendering: pixelated;
+  animation: cat-walk 0.5s steps(8) infinite, cat-flip 20s steps(1) infinite;
+}
+
+.pixel-cat{
+    top: -34vh;
+    right: 60vw;
+}
+
+@keyframes cat-travel {
+  0%, 100% {
+    left: 0%;
+  }
+  50% {
+    left: 100%;
+  }
+}
+
+@keyframes cat-flip {
+  0%, 100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(-1);
+  }
+}
+
+@keyframes cat-walk {
+  0%, 100% {
+    box-shadow:
+      calc(var(--p)*2) calc(var(--p)*-2) #e67e22, calc(var(--p)*6) calc(var(--p)*-2) #e67e22,
+      calc(var(--p)*2) calc(var(--p)*-1) #e67e22, calc(var(--p)*3) calc(var(--p)*-1) #e67e22, calc(var(--p)*5) calc(var(--p)*-1) #e67e22, calc(var(--p)*6) calc(var(--p)*-1) #e67e22,
+      calc(var(--p)*2) 0 #e67e22, calc(var(--p)*3) 0 #e67e22, calc(var(--p)*4) 0 #e67e22, calc(var(--p)*5) 0 #e67e22, calc(var(--p)*6) 0 #e67e22,
+      calc(var(--p)*2) var(--p) #e67e22, calc(var(--p)*3) var(--p) #fff, calc(var(--p)*4) var(--p) #e67e22, calc(var(--p)*5) var(--p) #fff, calc(var(--p)*6) var(--p) #e67e22,
+      calc(var(--p)*2) calc(var(--p)*2) #e67e22, calc(var(--p)*3) calc(var(--p)*2) #e67e22, calc(var(--p)*4) calc(var(--p)*2) #f1c40f, calc(var(--p)*5) calc(var(--p)*2) #e67e22, calc(var(--p)*6) calc(var(--p)*2) #e67e22,
+      calc(var(--p)*1) calc(var(--p)*3) #d35400, calc(var(--p)*2) calc(var(--p)*3) #d35400, calc(var(--p)*3) calc(var(--p)*3) #d35400, calc(var(--p)*4) calc(var(--p)*3) #d35400,
+      0 calc(var(--p)*4) #d35400, calc(var(--p)*1) calc(var(--p)*4) #d35400, calc(var(--p)*2) calc(var(--p)*4) #d35400, calc(var(--p)*3) calc(var(--p)*4) #d35400,
+      calc(var(--p)*-1) calc(var(--p)*3) #d35400, calc(var(--p)*-2) calc(var(--p)*2) #d35400,
+      0 calc(var(--p)*5) #d35400, calc(var(--p)*3) calc(var(--p)*5) #d35400,
+      0 calc(var(--p)*6) #d35400, calc(var(--p)*3) calc(var(--p)*6) #d35400;
+  }
+  50% {
+    box-shadow:
+      calc(var(--p)*2) calc(var(--p)*-2) #e67e22, calc(var(--p)*6) calc(var(--p)*-2) #e67e22,
+      calc(var(--p)*2) calc(var(--p)*-1) #e67e22, calc(var(--p)*3) calc(var(--p)*-1) #e67e22, calc(var(--p)*5) calc(var(--p)*-1) #e67e22, calc(var(--p)*6) calc(var(--p)*-1) #e67e22,
+      calc(var(--p)*2) 0 #e67e22, calc(var(--p)*3) 0 #e67e22, calc(var(--p)*4) 0 #e67e22, calc(var(--p)*5) 0 #e67e22, calc(var(--p)*6) 0 #e67e22,
+      calc(var(--p)*2) var(--p) #e67e22, calc(var(--p)*3) var(--p) #fff, calc(var(--p)*4) var(--p) #e67e22, calc(var(--p)*5) var(--p) #fff, calc(var(--p)*6) var(--p) #e67e22,
+      calc(var(--p)*2) calc(var(--p)*2) #e67e22, calc(var(--p)*3) calc(var(--p)*2) #e67e22, calc(var(--p)*4) calc(var(--p)*2) #f1c40f, calc(var(--p)*5) calc(var(--p)*2) #e67e22, calc(var(--p)*6) calc(var(--p)*2) #e67e22,
+      calc(var(--p)*1) calc(var(--p)*3) #d35400, calc(var(--p)*2) calc(var(--p)*3) #d35400, calc(var(--p)*3) calc(var(--p)*3) #d35400, calc(var(--p)*4) calc(var(--p)*3) #d35400,
+      0 calc(var(--p)*4) #d35400, calc(var(--p)*1) calc(var(--p)*4) #d35400, calc(var(--p)*2) calc(var(--p)*4) #d35400, calc(var(--p)*3) calc(var(--p)*4) #d35400,
+      calc(var(--p)*-1) calc(var(--p)*3) #d35400, calc(var(--p)*-2) calc(var(--p)*3) #d35400,
+      calc(var(--p)*-1) calc(var(--p)*5) #d35400, calc(var(--p)*4) calc(var(--p)*5) #d35400,
+      calc(var(--p)*-1) calc(var(--p)*6) #d35400, calc(var(--p)*4) calc(var(--p)*6) #d35400;
+  }
+}
+.storm-wrapper {
+  position: absolute;
+  top: -30%;
+  left: -30%;
+  width: 160%;
+  height: 160%;
+  transform: rotate(18deg);
+  pointer-events: none;
+}
+
+.rain {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.layer-1 {
+  background: radial-gradient(
+    circle at 20% 40%, 
+    rgba(255, 255, 255, 0.12) 0%, 
+    rgba(255, 255, 255, 0.12) 4%, 
+    transparent 12%
+  );
+  background-size: 47px 73px;
+  animation: fall-1 2.1s linear infinite;
+}
+
+.layer-2 {
+  background: radial-gradient(
+    circle at 75% 15%, 
+    rgba(255, 255, 255, 0.08) 0%, 
+    rgba(255, 255, 255, 0.08) 3%, 
+    transparent 10%
+  );
+  background-size: 83px 113px;
+  animation: fall-2 3.4s linear infinite;
+}
+
+.layer-3 {
+  background: radial-gradient(
+    circle at 45% 80%, 
+    rgba(255, 255, 255, 0.14) 0%, 
+    rgba(255, 255, 255, 0.14) 5%, 
+    transparent 15%
+  );
+  background-size: 61px 53px;
+  animation: fall-3 1.6s linear infinite;
+}
+
+@keyframes fall-1 {
+  0% { background-position: 13px 0px; }
+  100% { background-position: 13px 73px; }
+}
+
+@keyframes fall-2 {
+  0% { background-position: 29px 0px; }
+  100% { background-position: 29px 113px; }
+}
+
+@keyframes fall-3 {
+  0% { background-position: 7px 0px; }
+  100% { background-position: 7px 53px; }
+}
+.cake-container{
+    position: relative;
+}
+.cake{
+    width: 200px;
+    height: 150px;
+    background-color: #f39c12;
+    border-radius: 10px;
+    position: relative;
+}
+.layer-top{
+    width: 180px;
+    height: 80px;
+    background-color: #e67e22;
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    border-radius: 10px;
+}
+.frosting{
+    width: 200px;
+    height: 30px;
+    background-color: #ff9ff3;
+    border-radius: 10px 10px 0 0;
+    position: absolute;
+    top: 0;
+}
+.candle{
+    width: 15px;
+    height: 60px;
+    background-color: #ffffff;
+    position: absolute;
+    top: -60px;
+    left: 92px;
+    border-radius: 2px;
+}
+.wick{
+    width: 2px;
+    height: 10px;
+    background-color: #000000;
+    position: absolute;
+    top: -10px;
+    left: 6.5px;
+}
+.flame{
+    width: 15px;
+    height: 35px;
+    background: linear-gradient(to bottom, #ff9800, #ff5722);
+    border-radius: 50% 50% 20% 20%;
+    position: absolute;
+    top: -42px;
+    left: 0;
+    animation: flicker 0.5s infinite alternate ease-in-out;
+    transform-origin: center bottom;
+    box-shadow: 0 0 20px 5px rgba(255, 152, 0, 0, 0.8);
+}
+@keyframes flicker{
+    0%{
+        transform: scalex(1) scaley(1) translatey(0);
+    }
+    25%{
+        transform: scalex(0.9) scaley(1.05) translatey(-2px);
+    }
+    50%{
+        transform: scalex(1.1) scaley(0.95) translatey(0);
+    }
+    75%{
+        transform: scalex(0.95) scaley(1.1) translatey(-1px);
+    }
+    100%{
+        transform: scalex(1) scaley(1) translatey(0);
+    }
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.cake-container{
+    position: absolute;
+    top: 77vh;
+    left: 42.5vw;
+}
+.text{
+    position: absolute;
+    width: 800px;
+    height: 400px;
+    box-sizing: border-box;
+    padding: 8px;
+    resize: none;
+    top: 25vh;
+    left: 20vw;
+}
+.text1{
+    position: absolute;
+    width: 800px;
+    height: 400px;
+    box-sizing: border-box;
+    padding: 8px;
+    resize: none;
+    top: 25vh;
+    left: 20vw;
+}
+.cancel{
+    animation: none !important;
+    display: none;
+}
+.skyline-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+  background: #0b0914;
+}
+
+.sky {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#0b0914, #1a152e, #312144);
+  z-index: 0;
+}
+
+.layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.building {
+  position: absolute;
+  bottom: 0;
+  background-image: linear-gradient(to right, transparent 50%, #0b0914 50%),
+                    linear-gradient(to bottom, transparent 50%, #0b0914 50%);
+}
+
+.back { z-index: 1; filter: blur(1.5px); }
+.back .building { background-color: #1c1829; background-size: 8px 14px; }
+.back .b1 { height: 550px; width: 120px; }
+.back .b2 { height: 650px; width: 140px; }
+.back .b3 { height: 580px; width: 110px; }
+
+.mid { z-index: 2; filter: blur(0.5px); }
+.mid .building { background-color: #2b243d; background-size: 14px 22px; }
+.mid .b1 { height: 380px; width: 150px; }
+.mid .b2 { height: 460px; width: 130px; }
+.mid .b3 { height: 410px; width: 160px; }
+
+.front { z-index: 3; }
+.front .building { background-color: #42375b; background-size: 20px 30px; }
+.front .b1 { height: 220px; width: 180px; }
+.front .b2 { height: 300px; width: 160px; }
+.front .b3 { height: 260px; width: 200px; }
+
+.foreground-content {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  color: white;
+  padding: 40px;
+}
+.text1{
+    background-color: white;
+    border: solid inset white;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: left;
+    font-family:'Times New Roman', Times, serif;
+}
+.imgs{
+    border-radius: 6px;
+    border: none;
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    top: 25vh;
+    left: 27vw;
+    width: 400px;
+}
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
+}
+
+#orientation-blocker {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #111111;
+  color: #ffffff;
+  z-index: 99999; 
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 1.5rem;
+}
+
+@media screen and (orientation: portrait) {
+  #orientation-blocker {
+    display: flex;
+  }
+
+  .app-container {
+    width: 100vh;  
+    height: 100vw; 
+    transform: rotate(-90deg); 
+    transform-origin: top left;
+    position: absolute;
+    top: 100%;
+    left: 0;
+  }
+}
